@@ -1,0 +1,104 @@
+.groupedList {
+  width: 100%;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.collapsePanel {
+  margin-bottom: 16px;
+}
+
+.groupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.groupHeader:hover {
+  opacity: 0.8;
+}
+
+.groupTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.groupType {
+  color: #1890ff;
+}
+
+.groupSettlement {
+  color: #52c41a;
+}
+
+.groupSummary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.summaryLabel {
+  color: #8c8c8c;
+}
+
+.summaryValue {
+  font-weight: 500;
+  color: #262626;
+}
+
+.summaryAmount {
+  color: #f5222d;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 48px 0;
+  color: #8c8c8c;
+}
+
+/* 响应式设计 - 移动端 */
+@media (max-width: 768px) {
+  .groupHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .groupSummary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .summaryItem {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* 响应式设计 - 平板 */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .groupSummary {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,117 @@
+.storeListPage {
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.breadcrumb {
+  margin-bottom: 16px;
+}
+
+.titleBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.backButton {
+  font-size: 16px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.summaryCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summaryCard {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.summaryCard:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  transition: box-shadow 0.3s;
+}
+
+.cardLabel {
+  font-size: 14px;
+  color: #8c8c8c;
+  margin-bottom: 8px;
+}
+
+.cardValue {
+  font-size: 28px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.cardValueAmount {
+  color: #f5222d;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.searchBox {
+  flex: 1;
+  max-width: 400px;
+}
+
+.errorContainer {
+  padding: 48px 0;
+  text-align: center;
+}
+
+.loadingContainer {
+  text-align: center;
+  padding: 48px 0;
+}
+
+/* 响应式设计 - 移动端 */
+@media (max-width: 768px) {
+  .storeListPage {
+    padding: 16px;
+  }
+
+  .titleBar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pageTitle {
+    font-size: 20px;
+  }
+
+  .summaryCards {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchBox {
+    max-width: 100%;
+  }
+}
